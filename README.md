@@ -1,40 +1,49 @@
-# Plantilla PIAPC para repositorios individuales
+# IA Enemigos
 
-Esta plantilla prepara un repositorio publico e individual para proyectos academicos de videojuegos. Es independiente del motor, lenguaje y tipo de juego.
-
-## Como usarla
-
-1. Crea un repositorio individual desde esta plantilla y conserva el commit inicial.
-2. Completa los datos de este archivo y de `GDD.md` cuando la consigna defina el problema de diseno.
-3. Agrega el proyecto creado con el motor elegido, sin mezclar archivos de otros motores.
-4. Incorpora al `.gitignore` las reglas oficiales o recomendadas para ese motor.
-5. Completa los documentos de `docs/` en el orden indicado por `docs/README.md`.
-6. Conserva commits pequenos y revisables durante el desarrollo.
+Prototipo academico de IA de enemigos con patrulla por waypoints y deteccion por radio, desarrollado con Phaser 4.2.1 y Vite.
 
 ## Datos del proyecto
 
-- Estudiante: [PENDIENTE]
-- Materia, comision y anio: [PENDIENTE]
-- Nombre del proyecto: [PENDIENTE]
-- Motor y version: [PENDIENTE]
-- Estado: [PENDIENTE]
+- Estudiante: Jacki Mauricio
+- Materia, comision y anio: Programacion de IA y Patrones de Comportamiento - Licenciatura en Produccion de Videojuegos y Entretenimiento Digital - 2026 (comision: [PENDIENTE])
+- Nombre del proyecto: IA Enemigos (provisional)
+- Motor y version: Phaser 4.2.1
+- Estado: Prototipo en desarrollo; patrulla y deteccion implementadas, pendiente de validacion en navegador
 
 ## Descripcion
 
-[Explica brevemente el juego o prototipo y su objetivo actual.]
+Prototipo 2D en vista cenital. El jugador se mueve por una arena rectangular y el enemigo recorre cuatro waypoints en bucle. Cuando el jugador entra en el radio de deteccion, el enemigo se detiene y cambia de color; cuando el jugador sale, retoma la patrulla hacia el waypoint pendiente. No hay persecucion, dano ni colision.
 
 ## Requisitos y ejecucion
 
-[Indica el motor, herramientas, versiones y pasos necesarios para abrir o ejecutar el proyecto.]
+- Node.js 22.14.0 (verificado)
+- npm 10.9.2 (verificado)
+- Dependencias: Phaser 4.2.1 y Vite 6.4.6
+
+Pasos para ejecutar:
+
+1. Instalar dependencias: `npm install`
+2. Iniciar el servidor de desarrollo: `npm run dev`
+3. Abrir la URL que muestra Vite (por defecto `http://localhost:5173`)
+
+Otros comandos:
+
+- Compilar: `npm run build`
+- Previsualizar la compilacion: `npm run preview`
+
+Nota: en PowerShell con la politica de ejecucion restringida, usar `npm.cmd` en lugar de `npm` (por ejemplo, `npm.cmd run dev`).
 
 ## Controles
 
-[Describe los controles disponibles o indica que todavia no existen.]
+- Flechas o WASD: mover al jugador.
+- Objetivo: entrar y salir del circulo de deteccion para observar el cambio de estado del enemigo.
 
 ## Creditos
 
-[Declara assets, sonidos, tipografias, plugins, codigo, referencias y licencias de terceros.]
+- Phaser 4.2.1 - licencia MIT (https://phaser.io)
+- Vite 6.4.6 - licencia MIT (https://vite.dev)
+- Formas geometricas generadas por codigo; no se usan assets externos.
 
 ## Entrega o demostracion
 
-[Agrega el enlace a una compilacion, video o publicacion cuando la entrega lo requiera.]
+[PENDIENTE: agregar enlace a compilacion, video o publicacion cuando corresponda.]
