@@ -1,0 +1,18 @@
+{
+  "name": "ia-enemigos",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Prototipo academico de IA de enemigos con patrulla y deteccion.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "phaser": "4.2.1"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}

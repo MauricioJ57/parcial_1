@@ -6,3 +6,21 @@ Thumbs.db
 .env
 .env.*
 !.env.example
+
+# Node / Vite
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.local
+
+# Registros y caches de npm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editores
+.idea/
+.vscode/*
+!.vscode/extensions.json
